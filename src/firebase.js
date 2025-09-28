@@ -4,7 +4,7 @@ import { getDatabase } from "firebase/database";
 
 // Your Firebase Web App Config
 const firebaseConfig = {
-  apiKey: "AIzaSyDQ1eEhfdPgL-9ODpUBALGvmm0gZzgJJF0",
+  apiKey: "...APIKEY...",
   authDomain: "floodguardx1-6ed9f.firebaseapp.com",
   databaseURL: "https://floodguardx1-6ed9f-default-rtdb.asia-southeast1.firebasedatabase.app",
   projectId: "floodguardx1-6ed9f",
@@ -18,3 +18,4 @@ const app = initializeApp(firebaseConfig);
 
 // Export Database
 export const db = getDatabase(app);
+
